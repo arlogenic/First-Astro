@@ -1,16 +1,39 @@
 ---
+import "../styles/global.css";
+import "../styles/scroll.css";
+import Header from "../components/Header.astro";
+import Hero from "../components/Hero.astro";
+import GridTest from "../components/GridTest.astro";
+import Hero02 from "../components/Hero02.astro";
+import SubHero from "../components/SubHero.astro";
+import CaseStudy from "../components/CaseStudy.astro";
+import OhMyBean from "../components/OhMyBean.astro";
+import CaseStudy2 from "../components/CaseStudy2.astro";
+import Whatwedo from "../components/Whatwedo.astro";
+import Work from "../components/Work.astro";
+import Footer from "../components/Footer.astro";
 ---
 
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Astro</title>
+  </head>
+  <body class="text-(--color-ascent)">
+    <Header />
+    <Hero />
+    <GridTest />
+    <!-- <Hero02 /> -->
+    <SubHero />
+    <CaseStudy />
+    <OhMyBean />
+    <CaseStudy2 />
+    <Whatwedo />
+    <Work />
+    <Footer />
+  </body>
 </html>

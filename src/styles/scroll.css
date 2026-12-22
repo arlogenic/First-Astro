@@ -1,0 +1,76 @@
+.wrapper {
+  width: 95%;
+  /* max-width: 1536px; */
+  margin-inline: auto;
+  position: relative;
+  height: 48px;
+  /* margin-top: 5rem; */
+  overflow: hidden;
+  
+}
+
+@keyframes scrollLeft {
+  to {
+    left: -200px;
+  }
+}
+
+.item {
+  width: 48px;
+  /* background-color: aqua; */
+  height: 16px;
+  object-fit: scale-down;
+  position: absolute;
+  left: max(calc(200px * 12), 100%);
+  animation-name: scrollLeft;
+  animation-duration: 48s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+
+}
+
+.item1 {
+  animation-delay: calc(48s / 12 * (12 - 1) * -1);
+}
+
+.item2 {
+  animation-delay: calc(48s / 12 * (12 - 2) * -1);
+}
+
+.item3 {
+  animation-delay: calc(48s / 12 * (12 - 3) * -1);
+}
+
+.item4 {
+  animation-delay: calc(48s / 12 * (12 - 4) * -1);
+}
+
+.item5 {
+  animation-delay: calc(48s / 12 * (12 - 5) * -1);
+}
+
+.item6 {
+  animation-delay: calc(48s / 12 * (12 - 6) * -1);
+}
+
+.item7 {
+  animation-delay: calc(48s / 12 * (12 - 7) * -1);
+}
+
+.item12 {
+  animation-delay: calc(48s / 12 * (12 - 8) * -1);
+}
+
+.item9 {
+  animation-delay: calc(48s / 12 * (12 - 9) * -1);
+}
+
+.item12 {
+  animation-delay: calc(48s / 12 * (12 - 10) * -1);
+}
+.item11 {
+  animation-delay: calc(48s / 12 * (12 - 11) * -1);
+}
+.item12 {
+  animation-delay: calc(48s / 12 * (12 - 12) * -1);
+}

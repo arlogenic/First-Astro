@@ -1,0 +1,90 @@
+---
+import ScrollLeft from "./scrollLeft.astro";
+---
+
+<div class="flex mx-auto w-full px-6 items-end justify-between mt-24 mb-8">
+  <!-- col 1 -->
+  <div class="flex flex-col gap-2">
+    <h3 class="text-2xl lg:text-3xl font-instrument font-medium mt-36">What we do</h3>
+    <h2 class="text-3xl lg:text-6xl max-w-[14ch] font-bold tracking-tight leading-6 lg:leading-13">
+      We design brands & build websites{" "}
+      <span class="absolute translate-x-4 -translate-y-8 lg:translate-x-10 lg:-translate-y-12 text-3xl lg:text-4xl">
+        &trade;
+      </span>
+      <span class="absolute translate-x-6  lg:translate-x-12 -translate-y-5 lg:-translate-y-9 text-lg lg:text-xl">&copy;</span>
+      <span class="absolute translate-x-10 lg:translate-x-16 -translate-y-8 lg:-translate-y-12 text-lg lg:text-xl">&reg;</span>
+    </h2>
+  </div>
+
+  <!-- col 2 -->
+
+  <div class="flex items-center justify-center gap-2">
+    <span>&larr;</span>
+    <p class="uppercase text-xs lg:text-sm font-bold">OUR CLIENTS</p>
+    <span>&rarr;</span>
+  </div>
+
+  <!-- end main div -->
+</div>
+
+<!-- scroll -->
+ <ScrollLeft />
+
+<!-- desc grid 4 -->
+<div class="grid grid-cols-2 md:grid-cols-4 mx-auto w-full px-6 gap-6 mb-24">
+  <!-- col 1  -->
+  <div class="flex flex-col gap-4 pt-4 justify-end border-t border-dashed">
+    <div class="flex items-center justify-between">
+      <img src="S.svg" alt="S" class="zoom-125" />
+      <h3 class="text-2xl lg:text-3xl font-instrument font-medium">Strategy</h3>
+    </div>
+    <p class="text-xs lg:text-sm indent-12">
+      Every project starts here. We define who you are, who you're for, and how
+      your brand should show up. Positioning, messaging, visual direction – the
+      decisions that make everything else make sense. Without this, design is
+      guesswork.
+    </p>
+  </div>
+
+  <!-- col 2  -->
+  <div class="flex flex-col gap-4 justify-end border-t border-dashed">
+    <div class="flex items-center justify-between">
+      <div class="flex gap-2">
+        <img src="L.svg" alt="L" class="zoom-125" />
+        <img src="B.svg" alt="B" class="zoom-125" />
+        <img src="P.svg" alt="P" class="zoom-125" />
+      </div>
+
+      <h3 class="text-2xl lg:text-3xl font-instrument font-medium">Brand identity</h3>
+    </div>
+    <p class="text-xs lg:text-sm indent-12">
+      Logo, typography, colour system, visual language, brand book. We build
+      identities that hold up across touchpoints, markets, and languages –
+      systems, not just logos. Everything your brand needs to show up
+      consistently, wherever it shows up.
+    </p>
+  </div>
+
+  <!-- col 3  -->
+  <div class="flex flex-col gap-4 justify-end items-end border-t border-dashed">
+    <h3 class="text-2xl lg:text-3xl font-instrument font-medium">Web design</h3>
+    <p class="text-xs lg:text-sm indent-12">
+      Websites designed for clarity and conversion. We structure the experience,
+      design every screen, and make sure it works across devices and contexts.
+      Whether it's a full corporate site, a product page, or a campaign landing
+      – designed to perform, not just to look good.
+    </p>
+  </div>
+
+  <!-- col 4  -->
+  <div class="flex flex-col gap-4 justify-end items-end border-t border-dashed">
+    <h3 class="text-2xl lg:text-3xl font-instrument font-medium">Development</h3>
+    <p class="text-xs lg:text-sm indent-12">
+      We build what we design. Framer, Webflow, custom solutions – responsive,
+      fast, and easy to manage without a developer. Because we handle both
+      design and code, what you approve is exactly what goes live. No handoff.
+      No reinterpretation. No surprises.
+    </p>
+  </div>
+  <!-- end of main div -->
+</div>
